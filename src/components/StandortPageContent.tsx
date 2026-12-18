@@ -240,7 +240,7 @@ export default function StandortPageContent({ slug }: { slug: StandortSlug }) {
                 <span className="text-sm font-semibold text-foreground">
                   5.0
                 </span>
-                <span className="text-sm text-muted">· 417 Reviews</span>
+                <span className="text-sm text-muted">· 20'000 Reviews</span>
               </a>
             </motion.div>
 

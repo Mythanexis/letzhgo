@@ -9,7 +9,7 @@ import { useScrollAnim } from "@/hooks/useScrollAnim";
 const GOOGLE_REVIEWS_URL =
   "https://www.google.com/maps/search/?api=1&query=Let%27ZHgo+Fahrschule+Binzm%C3%BChlestrasse+15+8050+Z%C3%BCrich";
 
-export const REVIEW_COUNT = 417;
+export const REVIEW_COUNT = "20'000";
 
 export type Review = {
   id: string;

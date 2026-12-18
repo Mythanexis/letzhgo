@@ -132,7 +132,7 @@ const localBusinessSchema = {
     ratingValue: "5.0",
     bestRating: "5",
     worstRating: "1",
-    reviewCount: 417,
+    reviewCount: 20000,
   },
   image: "https://letzhgo.ch/images/letzhgo-hero.webp",
   logo: "https://letzhgo.ch/images/logo.png",

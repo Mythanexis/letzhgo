@@ -132,9 +132,9 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-6 pb-24 pt-16 md:pb-32 md:pt-20">
           <TrustBar />
           <PathSelector />
-          <div className="mx-auto max-w-2xl text-center">
+          <div className="text-center">
             <motion.div {...anim({ y: 28, duration: 0.8 })}>
-              <h2 className="text-4xl font-bold leading-[1.08] tracking-tight text-foreground md:text-5xl">
+              <h2 className="text-4xl font-bold leading-[1.08] tracking-tight text-foreground md:whitespace-nowrap md:text-5xl">
                 Dein Vorteil:{" "}
                 <span className="text-accent">optimal vorbereitet.</span>
               </h2>
